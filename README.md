@@ -6,11 +6,7 @@
 [![MYSQL](https://img.shields.io/static/v1?label=mysql&message=8.0.10&color=blueviolet)](https://shields.io/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://shields.io/)
 
-### [🌐 Website](https://stackoverflow-clone-client.vercel.app)  |  [📹 Demo Video](https://www.youtube.com/watch?v=bUAAgfGOfYg)
-
-### API Hosted On
-- __[stackoverflow-clone-api.onrender.com](https://stackoverflow-clone-api.onrender.com) (Primary)__
-- __[stackoverflow-clone-backend.herokuapp.com](https://stackoverflow-clone-backend.herokuapp.com)__
+### [🌐 Website](https://stackoverflow-clone-client.vercel.app)  |  [📖 About the project](https://mayankaggarwal.com/post/stackoverflow-clone)  |  [📹 Demo Video](https://www.youtube.com/watch?v=bUAAgfGOfYg)
 
 
 
@@ -102,7 +98,7 @@ _Follow the steps properly (manual or Docker) and you are good to go._
 
 ## API Endpoints
 
-API is currently hosted on __[stackoverflow-clone-api.onrender.com](https://stackoverflow-clone-api.onrender.com)__ and __[stackoverflow-clone-backend.herokuapp.com](https://stackoverflow-clone-backend.herokuapp.com)__.
+The hosted API is offline. Run it locally with the steps above.
 
 You can view and read the API endpoints samples [here](https://documenter.getpostman.com/view/10053385/UVC3kTiG#f02c9fce-5737-4cd6-9d8e-ad48233102c7). This is API documentation for the back-end.
 
@@ -153,6 +149,10 @@ But, if you want use Postman to test the API in local machine, you need to follo
 ## Contributing
 
 - Go to [Contributing.md](./CONTRIBUTING.md)
+
+## Author
+
+Built by [Mayank Aggarwal](https://mayankaggarwal.com). Read more about [the Stack Overflow clone](https://mayankaggarwal.com/post/stackoverflow-clone) and [his other work](https://mayankaggarwal.com/about).
 
 ## DEMO
 
